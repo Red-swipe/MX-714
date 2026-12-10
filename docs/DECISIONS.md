@@ -23,3 +23,29 @@
 - **Date:** 2026-12-10
 - **Decision:** Build in this order: calculator, testing, Cerberus, testing, installer, testing.
 - **Status:** Accepted
+
+## D-005 — Agent skills installed into `.agents/skills/`
+
+- **Date:** 2026-12-11
+- **Decision:** Install nine skills, one folder each, copied unmodified from these exact commits:
+
+| Skill folder | Source | Commit |
+|---|---|---|
+| `ponytail` | https://github.com/DietrichGebert/ponytail | `2f9ecb8af28c4a9382bf2004710a1b1078dc1ffb` |
+| `python-project` | https://github.com/hugobatista/agent-skills | `a8bfb37b3984a328944a77ce20d7e1c54c578d89` |
+| `systematic-debugging` | https://github.com/obra/superpowers/tree/main/skills/systematic-debugging | `22f0b463e7a5e579904dd6211a520321035526f7` |
+| `test-driven-development` | https://github.com/obra/superpowers/tree/main/skills/test-driven-development | `22f0b463e7a5e579904dd6211a520321035526f7` |
+| `code-review` | https://github.com/JPeetz/agent-skills | `415711e29094de9d413bf49090f903dd5d3dbef9` |
+| `security-audit` | https://github.com/cloudflare/security-audit-skill | `b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6` |
+| `performance-profiler` | https://github.com/JayRHa/agent-skills | `f9a456bf34c297bd23fb234f410ec9b239ebed14` |
+| `git-workflow-and-versioning` | https://github.com/addyosmani/agent-skills | `57d90c8b288b6d87787e6451f24af6e095ef4488` |
+| `package-python-exe` | https://github.com/AhmedMedani01/package-python-exe | `392e1a43e6b6e2d8cdd264012b946eeea8d46e20` |
+
+- **Notes:**
+  - Only skill folders were copied. Upstream hooks, plugins, installers and npm packages were not installed or run.
+  - `package-python-exe` has no `LICENSE` file upstream; its MIT text was copied verbatim from the repo README.
+  - `using-superpowers` was installed, then removed on 2026-12-11. The multi-skill Superpowers repo is therefore represented only by `systematic-debugging` and `test-driven-development`.
+  - `python-project` (Python Engineering) references two skills that are **not installed**: `python-ci` and `python-devcontainer`. Its CI and devcontainer guidance is therefore unavailable.
+  - Other skill files reference skills that are not installed (report only, files left unedited): `systematic-debugging` → `superpowers:verification-before-completion`; `git-workflow-and-versioning` → `code-review-and-quality`, `api-and-interface-design`, `deprecation-and-migration`, `shipping-and-launch`; `test-driven-development/writing-good-tests.md` → `superpowers:writing-skills`; `code-review` → an optional GitHub skill.
+  - Concerns: `security-audit` ships Node scripts that fetch advisory data from `api.osv.dev`; `systematic-debugging` and `performance-profiler` ship scripts that execute commands; `ponytail` and test-driven development disagree on whether trivial changes need tests.
+- **Status:** Accepted
