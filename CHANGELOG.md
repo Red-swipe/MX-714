@@ -5,3 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
+
+### Added
+
+- Nine agent skills under `.agents/skills/`: ponytail, python-project, systematic-debugging,
+  test-driven-development, code-review, security-audit, performance-profiler,
+  git-workflow-and-versioning, package-python-exe (see D-005).
+
+### Changed
+
+- AGENTS.md rule 6 now also requires a CHANGELOG.md entry and updates to any other
+  project Markdown file a task made outdated (see D-006).
+
+### Removed
+
+- The `using-superpowers` skill, installed then withdrawn the same day.

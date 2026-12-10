@@ -15,4 +15,4 @@
 3. No application code until 22 December 2026.
 4. Use relevant skills in `.agents/skills/` and name them in your summary. If none apply or none are installed, say so.
 5. Never commit secrets or license signing keys.
-6. After each task, update `docs/MEMORY.md`, add any decision to `docs/DECISIONS.md`, then commit and push.
+6. After each task, update docs/MEMORY.md, add any decision to docs/DECISIONS.md, add notable changes to CHANGELOG.md, and update any other existing .md file the task made outdated. List the files you updated, then commit and push.

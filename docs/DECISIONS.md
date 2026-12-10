@@ -49,3 +49,10 @@
   - Other skill files reference skills that are not installed (report only, files left unedited): `systematic-debugging` → `superpowers:verification-before-completion`; `git-workflow-and-versioning` → `code-review-and-quality`, `api-and-interface-design`, `deprecation-and-migration`, `shipping-and-launch`; `test-driven-development/writing-good-tests.md` → `superpowers:writing-skills`; `code-review` → an optional GitHub skill.
   - Concerns: `security-audit` ships Node scripts that fetch advisory data from `api.osv.dev`; `systematic-debugging` and `performance-profiler` ship scripts that execute commands; `ponytail` and test-driven development disagree on whether trivial changes need tests.
 - **Status:** Accepted
+
+## D-006 — Task close-out also updates CHANGELOG.md and stale docs
+
+- **Date:** 2026-12-11
+- **Decision:** Replace AGENTS.md rule 6. After each task the agent updates `docs/MEMORY.md`, records any decision in `docs/DECISIONS.md`, adds notable changes to `CHANGELOG.md`, and updates any other existing Markdown file the task made outdated. The agent lists the files it updated, then commits and pushes.
+- **Rationale:** D-005 was committed without a CHANGELOG entry, and nothing forced a check for other Markdown left stale by a change. The rule now covers both.
+- **Status:** Accepted
