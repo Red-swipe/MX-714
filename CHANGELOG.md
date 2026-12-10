@@ -16,6 +16,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 - AGENTS.md rule 6 now also requires a CHANGELOG.md entry and updates to any other
   project Markdown file a task made outdated (see D-006).
+- `docs/RESEARCH.md` replaced with a full licence and feasibility analysis of the
+  `casio-fx-991es-emulator-main` upload: proprietary Casio emulator, no source,
+  nothing reusable (see D-007).
 
 ### Removed
 

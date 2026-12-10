@@ -56,3 +56,10 @@
 - **Decision:** Replace AGENTS.md rule 6. After each task the agent updates `docs/MEMORY.md`, records any decision in `docs/DECISIONS.md`, adds notable changes to `CHANGELOG.md`, and updates any other existing Markdown file the task made outdated. The agent lists the files it updated, then commits and pushes.
 - **Rationale:** D-005 was committed without a CHANGELOG entry, and nothing forced a check for other Markdown left stale by a change. The rule now covers both.
 - **Status:** Accepted
+
+## D-007 — Nothing is reused from the casio emulator upload
+
+- **Date:** 2026-12-11
+- **Decision:** Adopt the finding recorded in `docs/RESEARCH.md`. The `casio-fx-991es-emulator-main` upload is a Casio commercial emulator, not open source, so MX 714 reuses nothing from it: no code, no fonts (`es03.ttf`, `es04.ttf`, `CASIOClassWizCW01.ttf`), no images, no ROM data, no faceplate artwork. The zip and extracted folder stay out of this repo and away from the coding agents.
+- **Still open:** whether MX 714 aims at a close visual replica or its own skin (the replica goal carries legal risk if the product is sold), and whether `Wenti-D/ClasswizDisplayFont` (OFL 1.1) can ship. Both need a decision before GUI work.
+- **Status:** Accepted
