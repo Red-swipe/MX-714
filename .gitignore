@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+develop-eggs/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv/
+venv/
+ENV/
+env/
+
+# Testing and tooling caches
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.mypy_cache/
+.ruff_cache/
+
+# Build output
+*.exe
+*.msi
+*.app
+*.dmg
+*.deb
+*.rpm
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Keys and license files
+*.pem
+*.key
+*.pfx
+*.p12
+license.key
+*.lic
+*.license
+
+# OS files
+.DS_Store
+Thumbs.db
