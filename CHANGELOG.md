@@ -11,6 +11,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Nine agent skills under `.agents/skills/`: ponytail, python-project, systematic-debugging,
   test-driven-development, code-review, security-audit, performance-profiler,
   git-workflow-and-versioning, package-python-exe (see D-005).
+- `docs/SCOPE.md` filled in: version 1 delivers twelve modes in a fixed build order,
+  each done only when it matches the physical calculator, under the product's own
+  skin; Cerberus and the installer come later (see D-008).
 
 ### Changed
 

@@ -61,5 +61,12 @@
 
 - **Date:** 2026-12-11
 - **Decision:** Adopt the finding recorded in `docs/RESEARCH.md`. The `casio-fx-991es-emulator-main` upload is a Casio commercial emulator, not open source, so MX 714 reuses nothing from it: no code, no fonts (`es03.ttf`, `es04.ttf`, `CASIOClassWizCW01.ttf`), no images, no ROM data, no faceplate artwork. The zip and extracted folder stay out of this repo and away from the coding agents.
-- **Still open:** whether MX 714 aims at a close visual replica or its own skin (the replica goal carries legal risk if the product is sold), and whether `Wenti-D/ClasswizDisplayFont` (OFL 1.1) can ship. Both need a decision before GUI work.
+- **Still open:** whether `Wenti-D/ClasswizDisplayFont` (OFL 1.1) can ship. The replica-versus-own-skin question is settled by D-008 (own skin).
+- **Status:** Accepted
+
+## D-008 — Version 1 scope
+
+- **Date:** 2026-12-11
+- **Decision:** Version 1 of MX 714 is a Python and pywebview scientific calculator that behaves like the fx 991EX, for me and a few testers, private testing only and not for sale. Twelve modes are required and built in this order: Calculate, Complex, Base N, Matrix, Vector, Statistics, Distribution, Spreadsheet, Table, Equation/Func, Inequality, Ratio. A mode is done when every tested key sequence gives the same result and screen content as the physical calculator, and it must pass before the next mode starts. The product carries its own name, branding and artwork, kept separate from the logic, with no Casio logo, names, fonts or assets. Cerberus and the installer come later.
+- **Recorded in:** `docs/SCOPE.md`.
 - **Status:** Accepted
