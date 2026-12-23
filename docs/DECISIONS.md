@@ -77,3 +77,10 @@
 - **Decision:** Keep and commit the `swarm` skill at `.agents/skills/swarm/SKILL.md` as a tenth project skill for parallel subagent exploration and audits.
 - **Notes:** The skill uses OpenCode's native subagent tool. No upstream source, commit, or LICENSE file is recorded in the repository; provenance should be added if it becomes available.
 - **Status:** Accepted
+
+## D-010 — Commit `claude_webview` prototype and exclude salvage archive
+
+- **Date:** 2026-12-23
+- **Decision:** Commit the `claude_webview/` pywebview prototype for reference and further development. Keep `reference_salvage.zip` untracked and add it to `.gitignore`; the proprietary Casio reference archive stays outside version control per D-007.
+- **Notes:** `claude_webview/app.py` imports `mvp_server.CalculatorController` from `E:\FORGE\casio_mvp`, so the prototype is not yet self-contained in this repository. The prototype includes `ui/ClassWizFontSet`; the font shipping decision from D-007 remains open.
+- **Status:** Accepted

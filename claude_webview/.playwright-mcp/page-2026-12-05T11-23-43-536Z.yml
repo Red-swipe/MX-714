@@ -1,0 +1,188 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]: MENTIS
+    - generic [ref=e6]: MX-714
+  - generic [ref=e8]:
+    - generic [ref=e9]:
+      - generic [ref=e10]: SHIFT
+      - button [ref=e11] [cursor=pointer]
+    - generic [ref=e12]:
+      - generic [ref=e13]: ALPHA
+      - button [ref=e14] [cursor=pointer]
+    - generic [ref=e16]:
+      - button "▲" [ref=e18] [cursor=pointer]
+      - button "◀" [ref=e19] [cursor=pointer]
+      - button "D-pad center" [ref=e20] [cursor=pointer]
+      - button "▶" [ref=e21] [cursor=pointer]
+      - button "▼" [ref=e22] [cursor=pointer]
+    - generic [ref=e23]:
+      - generic [ref=e24]: MENU SETUP
+      - button [ref=e25] [cursor=pointer]
+    - generic [ref=e26]:
+      - generic [ref=e27]: "ON"
+      - button [ref=e28] [cursor=pointer]
+  - generic [ref=e29]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - generic [ref=e32]: QR
+        - button "OPTN" [ref=e33] [cursor=pointer]
+      - generic [ref=e34]:
+        - generic [ref=e35]: SOLVE=
+        - button "CALC" [ref=e36] [cursor=pointer]
+      - generic [ref=e37]:
+        - generic [ref=e38]: "d/dx:"
+        - button "integral" [ref=e39] [cursor=pointer]:
+          - generic [ref=e40]: ∫
+      - generic [ref=e45]:
+        - generic [ref=e46]: Σy
+        - button "x" [ref=e47] [cursor=pointer]
+    - generic [ref=e48]:
+      - button "fraction" [ref=e57] [cursor=pointer]
+      - generic [ref=e62]:
+        - generic [ref=e63]: ∛
+        - button "square root" [ref=e64] [cursor=pointer]
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - generic [ref=e70]:
+            - text: x
+            - superscript [ref=e71]: "3"
+          - text: DEC
+        - button [ref=e72] [cursor=pointer]:
+          - text: x
+          - superscript [ref=e73]: "2"
+      - generic [ref=e74]:
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - superscript [ref=e77]: x
+            - text: √□
+          - text: HEX
+        - button "power template" [ref=e78] [cursor=pointer]:
+          - generic [ref=e79]: x
+      - generic [ref=e82]:
+        - generic [ref=e83]:
+          - generic [ref=e84]:
+            - text: "10"
+            - superscript [ref=e85]: x
+          - text: BIN
+        - button "log" [ref=e86] [cursor=pointer]
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - text: e
+            - superscript [ref=e92]: x
+          - text: OCT
+        - button "ln" [ref=e93] [cursor=pointer]
+    - generic [ref=e94]:
+      - generic [ref=e95]:
+        - generic [ref=e96]:
+          - generic [ref=e97]:
+            - text: log
+            - subscript [ref=e98]: a
+          - text: A
+        - button "(-)" [ref=e99] [cursor=pointer]
+      - generic [ref=e100]:
+        - generic [ref=e101]: FACT B
+        - button "°′″" [ref=e102] [cursor=pointer]
+      - generic [ref=e103]:
+        - generic [ref=e104]: x! C
+        - button [ref=e105] [cursor=pointer]:
+          - text: x
+          - superscript [ref=e106]: −1
+      - generic [ref=e107]:
+        - generic [ref=e108]:
+          - generic [ref=e109]:
+            - text: sin
+            - superscript [ref=e110]: −1
+          - text: D
+        - button "sin" [ref=e111] [cursor=pointer]
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - generic [ref=e114]:
+            - text: cos
+            - superscript [ref=e115]: −1
+          - text: E
+        - button "cos" [ref=e116] [cursor=pointer]
+      - generic [ref=e117]:
+        - generic [ref=e118]:
+          - generic [ref=e119]:
+            - text: tan
+            - superscript [ref=e120]: −1
+          - text: F
+        - button "tan" [ref=e121] [cursor=pointer]
+    - generic [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e124]: RECALL
+        - button "STO" [ref=e125] [cursor=pointer]
+      - generic [ref=e126]:
+        - generic [ref=e128]:
+          - generic [ref=e129]: ←
+          - generic [ref=e130]: →
+        - button "ENG" [ref=e131] [cursor=pointer]
+      - generic [ref=e132]:
+        - generic [ref=e133]: Abs
+        - button "(" [ref=e134] [cursor=pointer]
+      - generic [ref=e135]:
+        - generic [ref=e136]: X
+        - button ")" [ref=e137] [cursor=pointer]
+      - generic [ref=e138]:
+        - generic [ref=e140]:
+          - generic [ref=e141]: a b/c↔d/c
+          - generic [ref=e142]: "y"
+        - button "S⇔D" [ref=e143] [cursor=pointer]
+      - generic [ref=e144]:
+        - generic [ref=e145]: M− M
+        - button "M+" [ref=e146] [cursor=pointer]
+    - generic [ref=e147]:
+      - generic [ref=e148]:
+        - generic [ref=e149]: CONST
+        - button "7" [ref=e150] [cursor=pointer]
+      - generic [ref=e151]:
+        - generic [ref=e152]: CONV
+        - button "8" [ref=e153] [cursor=pointer]
+      - generic [ref=e154]:
+        - generic [ref=e155]: RESET
+        - button "9" [ref=e156] [cursor=pointer]
+      - generic [ref=e157]:
+        - generic [ref=e158]: INS UNDO
+        - button "DEL" [ref=e159] [cursor=pointer]
+      - generic [ref=e160]:
+        - generic [ref=e161]: "OFF"
+        - button "AC" [ref=e162] [cursor=pointer]
+    - generic [ref=e163]:
+      - button "4" [ref=e166] [cursor=pointer]
+      - button "5" [ref=e169] [cursor=pointer]
+      - button "6" [ref=e172] [cursor=pointer]
+      - generic [ref=e173]:
+        - generic [ref=e174]: nPr
+        - button "×" [ref=e175] [cursor=pointer]
+      - generic [ref=e176]:
+        - generic [ref=e177]: nCr
+        - button "÷" [ref=e178] [cursor=pointer]
+    - generic [ref=e179]:
+      - button "1" [ref=e182] [cursor=pointer]
+      - button "2" [ref=e185] [cursor=pointer]
+      - button "3" [ref=e188] [cursor=pointer]
+      - generic [ref=e189]:
+        - generic [ref=e190]: Pol
+        - button "+" [ref=e191] [cursor=pointer]
+      - generic [ref=e192]:
+        - generic [ref=e193]: Rec
+        - button "−" [ref=e194] [cursor=pointer]
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - generic [ref=e197]: Rnd
+        - button "0" [ref=e198] [cursor=pointer]
+      - generic [ref=e199]:
+        - generic [ref=e200]: Ran# RanInt
+        - button "." [ref=e201] [cursor=pointer]
+      - generic [ref=e202]:
+        - generic [ref=e203]: π e
+        - button [ref=e204] [cursor=pointer]:
+          - text: ×10
+          - superscript [ref=e205]: x
+      - generic [ref=e206]:
+        - generic [ref=e207]: "%"
+        - button "Ans" [ref=e208] [cursor=pointer]
+      - generic [ref=e209]:
+        - generic [ref=e210]: ≈
+        - button "=" [ref=e211] [cursor=pointer]

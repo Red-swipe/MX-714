@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mentis MX-714</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="shell">
+  <div class="calc">
+
+    <div class="hdr">
+      <div class="brand-casio">MENTIS</div>
+      <div class="brand-cwiz">MX-714</div>
+    </div>
+
+    <div class="lcd-bezel">
+      <div class="lcd" id="lcdDisplay"></div>
+    </div>
+
+    <div class="top-row top-controls">
+      <div class="bwc">
+        <span class="lbl ly">SHIFT</span>
+        <button class="bc" data-key="shift"></button>
+      </div>
+      <div class="bwc">
+        <span class="lbl lp">ALPHA</span>
+        <button class="bc" data-key="alpha"></button>
+      </div>
+
+      <div class="dpo">
+        <div class="dpad">
+          <div class="dpad-ring"></div>
+          <button class="dp dp-u" data-key="dpad_up">▲</button>
+          <button class="dp dp-l" data-key="dpad_left">◀</button>
+          <button class="dp dp-c" data-key="dpad_center" aria-label="D-pad center"></button>
+          <button class="dp dp-r" data-key="dpad_right">▶</button>
+          <button class="dp dp-d" data-key="dpad_down">▼</button>
+        </div>
+      </div>
+
+      <div class="bwc">
+        <span class="lbl"><span class="lg">MENU</span> <span class="shift-mark">SETUP</span></span>
+        <button class="bc" data-shift="SETUP" data-key="setup"></button>
+      </div>
+      <div class="bwc">
+        <span class="lbl lg">ON</span>
+        <button class="bc" data-key="on"></button>
+      </div>
+    </div>
+
+    <div class="btns">
+
+      <div class="special-row">
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">QR</span></span>
+          <button class="b" data-shift="QR" data-key="optn">OPTN</button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">SOLVE</span><span class="alpha-mark">=</span></span>
+          <button class="b" data-shift="SOLVE" data-alpha="=" data-key="calc">CALC</button>
+        </div>
+        <div></div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">d/dx</span><span class="alpha-mark">:</span></span>
+          <button class="b math-template" data-shift="Sigma" data-alpha=":" data-key="integral" aria-label="integral">
+            <span class="glyph int-glyph">
+              <span class="ibox top"></span><span class="int-sign">∫</span>
+              <span class="ibox bottom"></span><span class="ibox arg"></span>
+            </span>
+          </button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">Σ</span><span class="alpha-mark">y</span></span>
+          <button class="b variable" data-shift="d/dx" data-alpha="y" data-key="variable">x</button>
+        </div>
+      </div>
+
+      <!-- This row is SIX keys on the reference calculator:
+           fraction / sqrt / square / power / log-base / ln -->
+      <div class="row">
+        <div class="bw">
+          <span class="lbl">
+            <span class="shift-mark mixed-frac-legend">
+              <span class="whole"></span><span class="mini-frac"><i></i><b></b><i></i></span>
+            </span>
+          </span>
+          <button class="b math-template" data-shift="mixed_fraction" data-key="fraction" aria-label="fraction">
+            <span class="glyph frac-glyph"><span class="box"></span><span class="bar"></span><span class="box"></span></span>
+          </button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">∛</span></span>
+          <button class="b math-template" data-shift="cuberoot" data-key="sqrt" aria-label="square root">
+            <svg viewBox="0 0 28 18" width="28" height="18" aria-hidden="true"
+                 style="display:block; overflow:visible;">
+              <path d="M2 10 L5 10 L7.5 15 L11 3.5 L25.5 3.5"
+                    fill="none" stroke="currentColor" stroke-width="1.6"
+                    stroke-linecap="round" stroke-linejoin="round"/>
+              <rect x="13.2" y="6.1" width="7" height="5.7"
+                    fill="none" stroke="currentColor" stroke-width="1.0"/>
+            </svg>
+          </button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">x<sup>3</sup></span> <span class="base-mark">DEC</span></span>
+          <button class="b" data-shift="cube" data-alpha="DEC" data-key="square">x<sup>2</sup></button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark xroot-legend"><sup>x</sup>√□</span> <span class="base-mark">HEX</span></span>
+          <button class="b math-template" data-shift="xroot" data-alpha="HEX" data-key="power" aria-label="power template">
+            <span class="glyph pow-glyph"><span class="x">x</span><span class="expbox"></span></span>
+          </button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">10<sup>x</sup></span> <span class="base-mark">BIN</span></span>
+          <button class="b" data-shift="10^x" data-alpha="BIN" data-key="log">
+            <span class="logbase-glyph">log<span class="basebox"></span></span>
+          </button>
+        </div>
+        <div class="bw">
+          <span class="lbl"><span class="shift-mark">e<sup>x</sup></span> <span class="base-mark">OCT</span></span>
+          <button class="b" data-shift="e^x" data-alpha="OCT" data-key="ln">ln</button>
+        </div>
+      </div>
+
+      <!-- Magenta ALPHA variables A-F belong across this six-key row. -->
+      <div class="row">
+        <div class="bw"><span class="lbl"><span class="shift-mark">log<sub>a</sub></span> <span class="alpha-mark">A</span></span><button class="b" data-shift="log_base" data-alpha="A" data-key="negate">(-)</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">FACT</span> <span class="alpha-mark">B</span></span><button class="b" data-shift="FACT" data-alpha="B" data-key="ellipsis">°′″</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">x!</span> <span class="alpha-mark">C</span></span><button class="b" data-shift="factorial" data-alpha="C" data-key="inverse">x<sup>−1</sup></button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">sin<sup>−1</sup></span> <span class="alpha-mark">D</span></span><button class="b" data-shift="asin" data-alpha="D" data-key="sin">sin</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">cos<sup>−1</sup></span> <span class="alpha-mark">E</span></span><button class="b" data-shift="acos" data-alpha="E" data-key="cos">cos</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">tan<sup>−1</sup></span> <span class="alpha-mark">F</span></span><button class="b" data-shift="atan" data-alpha="F" data-key="tan">tan</button></div>
+      </div>
+
+      <div class="row">
+        <div class="bw"><span class="lbl"><span class="shift-mark">RECALL</span></span><button class="b" data-shift="RECALL" data-key="sto">STO</button></div>
+        <div class="bw"><span class="lbl"><span class="eng-arrows"><span class="left">←</span><span class="right">→</span></span></span><button class="b" data-shift="ENG_LEFT" data-alpha="i" data-key="eng">ENG</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">Abs</span></span><button class="b" data-shift="Abs" data-key="left_paren">(</button></div>
+        <div class="bw"><span class="lbl"><span class="alpha-mark">X</span></span><button class="b" data-shift="comma" data-alpha="X" data-key="right_paren">)</button></div>
+        <div class="bw"><span class="lbl"><span class="sd-legend"><span class="shift-mark">a b/c↔d/c</span><span class="alpha-mark">y</span></span></span><button class="b" data-shift="fraction_toggle" data-alpha="y" data-key="s_to_d">S⇔D</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">M−</span> <span class="alpha-mark">M</span></span><button class="b" data-shift="M-" data-alpha="M" data-key="m_plus">M+</button></div>
+      </div>
+
+      <div class="row numeric-row">
+        <div class="bw"><span class="lbl"><span class="shift-mark">CONST</span></span><button class="b bn" data-shift="CONST" data-key="7">7</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">CONV</span></span><button class="b bn" data-shift="CONV" data-key="8">8</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">RESET</span></span><button class="b bn" data-shift="RESET" data-key="9">9</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">INS</span> <span class="alpha-mark">UNDO</span></span><button class="b bdel" data-shift="INS" data-alpha="UNDO" data-key="del">DEL</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">OFF</span></span><button class="b bac" data-shift="OFF" data-key="ac">AC</button></div>
+      </div>
+
+      <div class="row numeric-row">
+        <div class="bw"><span class="lbl">&nbsp;</span><button class="b bn" data-key="4">4</button></div>
+        <div class="bw"><span class="lbl">&nbsp;</span><button class="b bn" data-key="5">5</button></div>
+        <div class="bw"><span class="lbl">&nbsp;</span><button class="b bn" data-key="6">6</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">nPr</span></span><button class="b bop" data-shift="nPr" data-key="multiply">×</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">nCr</span></span><button class="b bop" data-shift="nCr" data-key="divide">÷</button></div>
+      </div>
+
+      <div class="row numeric-row">
+        <div class="bw"><span class="lbl">&nbsp;</span><button class="b bn" data-key="1">1</button></div>
+        <div class="bw"><span class="lbl">&nbsp;</span><button class="b bn" data-key="2">2</button></div>
+        <div class="bw"><span class="lbl">&nbsp;</span><button class="b bn" data-key="3">3</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">Pol</span></span><button class="b bop" data-shift="Pol" data-key="plus">+</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">Rec</span></span><button class="b bop" data-shift="Rec" data-key="minus">−</button></div>
+      </div>
+
+      <div class="row numeric-row">
+        <div class="bw"><span class="lbl"><span class="shift-mark">Rnd</span></span><button class="b bn" data-shift="Rnd" data-key="0">0</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">Ran#</span> <span class="alpha-mark">RanInt</span></span><button class="b bn" data-shift="Ran#" data-alpha="RanInt" data-key="decimal">.</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">π</span> <span class="alpha-mark">e</span></span><button class="b bop scientific-wide" data-shift="pi" data-alpha="e" data-key="scientific">×10<sup>x</sup></button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">%</span></span><button class="b bop" style="font-size:14px;font-weight:600" data-shift="percent" data-key="ans">Ans</button></div>
+        <div class="bw"><span class="lbl"><span class="shift-mark">≈</span></span><button class="b bop" data-shift="approx" data-key="equals">=</button></div>
+      </div>
+
+      <div class="bottom-pad"></div>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

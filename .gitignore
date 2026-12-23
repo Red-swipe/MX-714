@@ -61,3 +61,6 @@ license.key
 # OS files
 .DS_Store
 Thumbs.db
+
+# Proprietary reference archive (see D-007, D-010)
+reference_salvage.zip
