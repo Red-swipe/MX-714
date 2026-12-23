@@ -91,3 +91,15 @@
 - **Decision:** Commit the `engine/` package (27 Python files) and `mvp_server.py` as the initial calculator engine and controller snapshot imported from `E:\FORGE\casio_mvp`; the `casio_mvp` checkout remains read-only reference.
 - **Notes:** The committed Python files are byte-identical to the corresponding files in `E:\FORGE\casio_mvp`. `mvp_server.py` still references browser assets not yet present in this repository, and integration with `claude_webview` and packaging remain pending.
 - **Status:** Accepted
+
+## D-012 — Root pywebview bridge and root `ui/` integration
+
+- **Date:** 2026-12-23
+- **Decision:** Establish the application entry point at root `app.py` with root `ui/` and root `requirements.txt`, copied from the `claude_webview/` prototype while leaving `claude_webview/` untouched as reference. Wire the Mentis UI directly to `mvp_server.CalculatorController` through a pywebview `js_api` bridge (`get_state`, `press`); do not run the legacy HTTP server. The `Api` bridge owns one fresh controller, wraps every controller call in its own `threading.Lock`, deep-copies returned state, validates dict payloads, and converts exceptions into a complete diagnostic error state (`ok: false`, `state: "ERROR"`, visible error text plus `bridgeError` details).
+- **Adaptations (no engine edits):**
+  - Root `ui/index.html` changes the menu button to `data-key="menu"` (keeping `data-shift="SETUP"`), because the controller blocks the `SETUP` action guard on `press_key({"key":"setup"})`.
+  - `action="RESET"` (Shift+9) is intercepted by the bridge: it calls `reset_calculator("all")` and clears shift, alpha, insert mode, undo stack, menu cursor, base and expression viewport so returned state matches a fresh reset, including `selectedMode`.
+  - Root `ui/app.js` waits for `pywebviewready`, fetches initial state, serializes presses through a promise queue with a request-sequence render guard, builds payload action labels from returned controller shift/alpha state, and renders bridge/init failures visibly on the LCD. LCD visuals and fonts stay as in the prototype.
+- **Limitations:** no forward delete exists in the controller (DEL backspaces; Shift+DEL toggles insert mode; Alpha+DEL undoes); many shift/alpha legends remain unsupported by controller tokens and are not invented in the bridge. The OFL `ClassWizFontSet` shipping question from D-007/D-010 stays open; existing font assets are preserved unchanged.
+- **Recorded in:** `docs/MEMORY.md` Phase A checkpoint.
+- **Status:** Accepted

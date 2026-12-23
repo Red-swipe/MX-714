@@ -20,6 +20,12 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   added to `.gitignore` and kept out of version control (see D-010).
 - `engine/` calculator engine package and `mvp_server.py` imported from `E:\FORGE\casio_mvp`
   (see D-011).
+- Root `app.py` (`Api` pywebview bridge), root `ui/` (`index.html`, `app.js`, `style.css`,
+  `ClassWizFontSet/`), and root `requirements.txt` wiring the Mentis UI to
+  `CalculatorController` (see D-012).
+- Integration test suite under `tests/` (`test_controller_backend.py`, `test_bridge.py`,
+  `test_ui_js.py`, `test_gui_smoke.py`) covering backend contract, bridge locking/reset/errors,
+  mocked JS rendering, and real pywebview GUI execution.
 
 ### Changed
 
