@@ -84,3 +84,10 @@
 - **Decision:** Commit the `claude_webview/` pywebview prototype for reference and further development. Keep `reference_salvage.zip` untracked and add it to `.gitignore`; the proprietary Casio reference archive stays outside version control per D-007.
 - **Notes:** `claude_webview/app.py` imports `mvp_server.CalculatorController` from `E:\FORGE\casio_mvp`, so the prototype is not yet self-contained in this repository. The prototype includes `ui/ClassWizFontSet`; the font shipping decision from D-007 remains open.
 - **Status:** Accepted
+
+## D-011 — Import `engine/` and `mvp_server.py` from casio_mvp
+
+- **Date:** 2026-12-23
+- **Decision:** Commit the `engine/` package (27 Python files) and `mvp_server.py` as the initial calculator engine and controller snapshot imported from `E:\FORGE\casio_mvp`; the `casio_mvp` checkout remains read-only reference.
+- **Notes:** The committed Python files are byte-identical to the corresponding files in `E:\FORGE\casio_mvp`. `mvp_server.py` still references browser assets not yet present in this repository, and integration with `claude_webview` and packaging remain pending.
+- **Status:** Accepted

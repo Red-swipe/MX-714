@@ -18,6 +18,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   exploration and audits (see D-009).
 - `claude_webview/` pywebview prototype committed for reference; `reference_salvage.zip`
   added to `.gitignore` and kept out of version control (see D-010).
+- `engine/` calculator engine package and `mvp_server.py` imported from `E:\FORGE\casio_mvp`
+  (see D-011).
 
 ### Changed
 
