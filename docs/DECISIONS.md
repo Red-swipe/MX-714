@@ -70,3 +70,10 @@
 - **Decision:** Version 1 of MX 714 is a Python and pywebview scientific calculator that behaves like the fx 991EX, for me and a few testers, private testing only and not for sale. Twelve modes are required and built in this order: Calculate, Complex, Base N, Matrix, Vector, Statistics, Distribution, Spreadsheet, Table, Equation/Func, Inequality, Ratio. A mode is done when every tested key sequence gives the same result and screen content as the physical calculator, and it must pass before the next mode starts. The product carries its own name, branding and artwork, kept separate from the logic, with no Casio logo, names, fonts or assets. Cerberus and the installer come later.
 - **Recorded in:** `docs/SCOPE.md`.
 - **Status:** Accepted
+
+## D-009 — Add `swarm` agent skill
+
+- **Date:** 2026-12-23
+- **Decision:** Keep and commit the `swarm` skill at `.agents/skills/swarm/SKILL.md` as a tenth project skill for parallel subagent exploration and audits.
+- **Notes:** The skill uses OpenCode's native subagent tool. No upstream source, commit, or LICENSE file is recorded in the repository; provenance should be added if it becomes available.
+- **Status:** Accepted

@@ -14,6 +14,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - `docs/SCOPE.md` filled in: version 1 delivers twelve modes in a fixed build order,
   each done only when it matches the physical calculator, under the product's own
   skin; Cerberus and the installer come later (see D-008).
+- `swarm` agent skill under `.agents/skills/swarm/SKILL.md`, for parallel subagent
+  exploration and audits (see D-009).
 
 ### Changed
 
